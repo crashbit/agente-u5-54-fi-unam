@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "fijas": {
+    "aprobacion_humana_nivel_3": true,
+    "denegar_salida_por_defecto": true,
+    "bind_permitido": "127.0.0.1"
+  },
+  "ajustables": {
+    "modelo": "Qwen/Qwen3-0.6B",
+    "precision": "INT4",
+    "dominios_permitidos": []
+  }
+}

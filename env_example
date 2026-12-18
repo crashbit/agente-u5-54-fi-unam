@@ -1,0 +1,6 @@
+# Copia este archivo como .env solo para pruebas locales (NUNCA subas .env a GitHub)
+AGENT_MODE=local-first
+MODEL_REPO=Qwen/Qwen3-0.6B
+MODEL_QUANT=INT4
+HOST_BIND=127.0.0.1
+ALLOW_EXTERNAL_NET=false

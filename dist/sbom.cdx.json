@@ -1,0 +1,73 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "name": "agente-semana-computo-movil-u5",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "file",
+      "name": "README.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d48fb35948a0f05f57ed1c075b291c3b2b676d9b1ef3afcba2bf1c0b86b5c960"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "env_example",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3428896326419f1c1398c60f3795816e4c8958505128659d4b5a8185804309e6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "HARDWARE_PLAN.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f532e49170ef6a16b0021e58a906d8604e69add10c74489dd5618503ccd6ba12"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "SOVEREIGNTY.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bae0bd02d21ff61eba562fd53574328cc719ecb22caeea3b005def8179028c75"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "config/politica.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8e71786fa95f4daa3fc11350303ce3ac32d399cc678a3c25b79a1bdbc3885bd3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "src/agente_local.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1184c575aae910d5de0d03a92aa30ee425c5bcaa3bbb9ba42fbfcbb6e97ab96a"
+        }
+      ]
+    }
+  ]
+}
